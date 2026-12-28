@@ -9,7 +9,7 @@ git init
 git add .
 git commit -m "Experiment 10: Version control and GitHub submission"
 git branch -M main
-git remote add origin 
+git remote add origin https://github.com/bharat008-star/fsdlab-3rd-lab.git
 git push -u origin main
 ```
 
