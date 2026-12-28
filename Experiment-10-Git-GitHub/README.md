@@ -14,7 +14,7 @@ git push -u origin main
 ```
 
 ## Result
-Verified live repository at `` (remote ``):
+Verified live repository at `https://github.com/bharat008-star/fsdlab-3rd-lab.git` (remote `https://github.com/bharat008-star/fsdlab-3rd-lab.git`):
 
 - HTTP status `200 OK`.
 - `README.md`, `.gitignore`, `output/`, and all 12 sequential experiment folders (`Experiment-01-Event-Loop/` through `Experiment-12-MERN-Student-System/`) are visible on GitHub with sequential per-experiment commit history (`01` → `12`).
