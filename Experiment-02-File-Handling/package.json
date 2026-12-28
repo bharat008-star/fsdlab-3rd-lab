@@ -1,0 +1,9 @@
+{
+  "name": "exp02-fs",
+  "version": "1.0.0",
+  "description": "File CRUD Operations Using the Node.js fs Module",
+  "main": "file-crud.js",
+  "scripts": {
+    "start": "node file-crud.js"
+  }
+}
