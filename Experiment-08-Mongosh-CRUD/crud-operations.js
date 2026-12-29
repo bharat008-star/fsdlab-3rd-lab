@@ -1,4 +1,3 @@
-// Run inside mongosh: load('crud-operations.js') or paste interactively
 use('studentDB');
 
 db.students.insertMany([

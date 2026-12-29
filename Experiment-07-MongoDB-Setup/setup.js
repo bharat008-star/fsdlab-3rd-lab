@@ -1,4 +1,3 @@
-// Run inside mongosh: load('setup.js') or paste commands interactively
 use('studentDB');
 db.createCollection('students');
 db.students.insertOne({
